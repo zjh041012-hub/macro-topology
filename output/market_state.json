@@ -1,12 +1,12 @@
 {
  "topMover": {
   "nodeId": "copper",
-  "text": "铜(LME) -1.44/5D · 69分位"
+  "text": "铜(LME) +4.63/5D · 70分位"
  },
  "dominantPathId": "p_auto_1",
  "divergenceCount": 0,
  "highRiskCount": 18,
  "regime": "EXTREME",
  "regimeNote": "自动识别: 0条背离, 18个高风险节点。",
- "updatedAt": "2026-11-30T22:50:58+00:00"
+ "updatedAt": "2026-12-01T11:04:58+00:00"
 }
