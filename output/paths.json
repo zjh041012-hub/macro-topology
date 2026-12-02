@@ -13,15 +13,13 @@
  },
  {
   "id": "p_auto_2",
-  "title": "财政信用担忧指数 → 黄金 → 黄金矿业股",
+  "title": "财政信用担忧指数 → 黄金",
   "nodeIds": [
    "fiscalworry",
-   "gold",
-   "goldminers"
+   "gold"
   ],
   "edgeIds": [
-   "e_worry_gold",
-   "e_gold_miners"
+   "e_worry_gold"
   ],
   "note": "由规则引擎根据20日动量一致性自动识别的激活传导链。"
  },
