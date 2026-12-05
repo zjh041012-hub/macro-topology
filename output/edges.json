@@ -600,7 +600,7 @@
   "relation": "negative",
   "mechanism": "RRP消耗缓冲银行准备金",
   "strength": 0.35,
-  "status": "DIVERGENCE"
+  "status": "INACTIVE"
  },
  {
   "id": "e_fci_spx",
