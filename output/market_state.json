@@ -1,12 +1,12 @@
 {
  "topMover": {
-  "nodeId": "spx",
-  "text": "标普500 -2/5D · 80分位"
+  "nodeId": "copper",
+  "text": "铜(LME) +0.11/5D · 70分位"
  },
  "dominantPathId": "p_auto_1",
  "divergenceCount": 0,
  "highRiskCount": 20,
  "regime": "EXTREME",
  "regimeNote": "自动识别: 0条背离, 20个高风险节点。",
- "updatedAt": "2026-12-10T00:17:35+00:00"
+ "updatedAt": "2026-12-10T10:37:17+00:00"
 }
