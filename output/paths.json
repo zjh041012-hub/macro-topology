@@ -15,25 +15,27 @@
  },
  {
   "id": "p_auto_2",
-  "title": "财政信用担忧指数 → 美债10Y期限溢价",
+  "title": "纳斯达克100 → 标普500 → 美国高收益债信用利差",
   "nodeIds": [
-   "fiscalworry",
-   "termprem"
+   "ndx",
+   "spx",
+   "hyspread"
   ],
   "edgeIds": [
-   "e_worry_tp"
+   "e_ndx_spx",
+   "e_spx_hy"
   ],
   "note": "由规则引擎根据20日动量一致性自动识别的激活传导链。"
  },
  {
   "id": "p_auto_3",
-  "title": "美元指数 → 欧元兑美元",
+  "title": "美国10年期国债收益率 → 美债2s10s利差",
   "nodeIds": [
-   "dxy",
-   "eurusd"
+   "us10y",
+   "t2s10s"
   ],
   "edgeIds": [
-   "e_dxy_eur"
+   "e_10y_curve"
   ],
   "note": "由规则引擎根据20日动量一致性自动识别的激活传导链。"
  }
