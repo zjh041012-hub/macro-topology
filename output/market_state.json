@@ -1,12 +1,12 @@
 {
  "topMover": {
-  "nodeId": "spx",
-  "text": "标普500 -3.43/5D · 78分位"
+  "nodeId": "fedfunds",
+  "text": "美联储政策利率 +25/5D · 43分位"
  },
  "dominantPathId": "p_auto_1",
- "divergenceCount": 0,
- "highRiskCount": 17,
+ "divergenceCount": 1,
+ "highRiskCount": 24,
  "regime": "EXTREME",
- "regimeNote": "自动识别: 0条背离, 17个高风险节点。",
- "updatedAt": "2026-12-11T11:41:22+00:00"
+ "regimeNote": "自动识别: 1条背离, 24个高风险节点。",
+ "updatedAt": "2026-12-12T02:43:44+00:00"
 }
