@@ -3179,11 +3179,11 @@
   ]
  },
  {
-  "value": 105.49,
-  "change1d": -0.17,
-  "change5d": 0.57,
-  "change20d": 2.01,
-  "change60d": 5.26,
+  "value": 105.51,
+  "change1d": -0.15,
+  "change5d": 0.58,
+  "change20d": 2.03,
+  "change60d": 5.28,
   "percentile": 86,
   "id": "dxy",
   "name": "美元指数",
@@ -3433,7 +3433,7 @@
    },
    {
     "date": "12-11",
-    "value": 105.493
+    "value": 105.51
    }
   ]
  },
@@ -6067,7 +6067,7 @@
    },
    {
     "date": "12-11",
-    "value": 620.398
+    "value": 620.4
    }
   ]
  },
@@ -6958,12 +6958,12 @@
   "stale": true
  },
  {
-  "value": -1.05,
+  "value": -1.15,
   "change1d": 0.0,
-  "change5d": -0.32,
-  "change20d": -1.05,
-  "change60d": -1.26,
-  "percentile": 29,
+  "change5d": -0.34,
+  "change20d": -1.15,
+  "change60d": -1.38,
+  "percentile": 27,
   "id": "inddemand",
   "name": "工业品需求(合成指标)",
   "category": "growth",
@@ -8872,16 +8872,16 @@
    },
    {
     "date": "12-11",
-    "value": 87.594
+    "value": 87.59
    }
   ]
  },
  {
-  "value": 3753.0,
-  "change1d": 0.2,
-  "change5d": -0.79,
-  "change20d": -3.42,
-  "change60d": -15.18,
+  "value": 3744.0,
+  "change1d": -0.06,
+  "change5d": -1.05,
+  "change20d": -3.67,
+  "change60d": -15.39,
   "percentile": 59,
   "id": "gold",
   "name": "黄金",
@@ -9131,17 +9131,17 @@
    },
    {
     "date": "12-11",
-    "value": 3753.4
+    "value": 3743.7
    }
   ]
  },
  {
-  "value": 76.95,
-  "change1d": -6.06,
-  "change5d": -7.46,
-  "change20d": -13.11,
-  "change60d": -23.28,
-  "percentile": 59,
+  "value": 77.2,
+  "change1d": -5.75,
+  "change5d": -7.16,
+  "change20d": -12.83,
+  "change60d": -23.03,
+  "percentile": 60,
   "id": "oil",
   "name": "原油(WTI)",
   "category": "asset",
@@ -9389,17 +9389,17 @@
    },
    {
     "date": "12-11",
-    "value": 76.95
+    "value": 77.2
    }
   ]
  },
  {
-  "value": 5.49,
-  "change1d": 0.25,
-  "change5d": -1.6,
-  "change20d": -9.72,
-  "change60d": -17.03,
-  "percentile": 67,
+  "value": 5.39,
+  "change1d": -1.57,
+  "change5d": -3.39,
+  "change20d": -11.36,
+  "change60d": -18.53,
+  "percentile": 64,
   "id": "copper",
   "name": "铜(LME)",
   "category": "asset",
@@ -9647,7 +9647,7 @@
    },
    {
     "date": "12-11",
-    "value": 5.489
+    "value": 5.389
    }
   ]
  },
@@ -9928,7 +9928,7 @@
    },
    {
     "date": "12-11",
-    "value": 26312.846
+    "value": 26312.85
    }
   ]
  },
@@ -11820,12 +11820,12 @@
   ]
  },
  {
-  "value": -1.0,
+  "value": -1.02,
   "change1d": 0.0,
-  "change5d": -0.3,
-  "change20d": -1.0,
-  "change60d": -1.2,
-  "percentile": 30,
+  "change5d": -0.31,
+  "change20d": -1.02,
+  "change60d": -1.22,
+  "percentile": 29,
   "id": "fiscalworry",
   "name": "财政信用担忧指数",
   "category": "risk",
