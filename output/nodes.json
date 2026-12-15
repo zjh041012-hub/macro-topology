@@ -1,11 +1,11 @@
 [
  {
-  "value": 4.93,
+  "value": 4.88,
   "change1d": 0.0,
-  "change5d": -8.0,
+  "change5d": -13.0,
   "change20d": -22.0,
   "change60d": -8.0,
-  "percentile": 93,
+  "percentile": 92,
   "id": "us10y",
   "name": "美国10年期国债收益率",
   "category": "rates",
@@ -16,14 +16,6 @@
   "stale": false,
   "invalidation": "若收益率回落至4.20%下方且美元同步走强,则财政供给主导逻辑失效,回归联储路径框架。",
   "history": [
-   {
-    "date": "09-21",
-    "value": 4.96
-   },
-   {
-    "date": "09-22",
-    "value": 4.96
-   },
    {
     "date": "09-23",
     "value": 5.11
@@ -254,17 +246,25 @@
    },
    {
     "date": "12-11",
-    "value": 4.93
+    "value": 4.88
+   },
+   {
+    "date": "12-14",
+    "value": 4.88
+   },
+   {
+    "date": "12-15",
+    "value": 4.88
    }
   ]
  },
  {
-  "value": 4.78,
+  "value": 4.74,
   "change1d": 0.0,
-  "change5d": -1.0,
-  "change20d": -10.0,
-  "change60d": 2.0,
-  "percentile": 91,
+  "change5d": -9.0,
+  "change20d": -6.0,
+  "change60d": 3.0,
+  "percentile": 89,
   "id": "us2y",
   "name": "美国2年期国债收益率",
   "category": "rates",
@@ -274,14 +274,6 @@
   "status": "ELEVATED",
   "stale": false,
   "history": [
-   {
-    "date": "09-21",
-    "value": 4.76
-   },
-   {
-    "date": "09-22",
-    "value": 4.71
-   },
    {
     "date": "09-23",
     "value": 4.85
@@ -512,16 +504,24 @@
    },
    {
     "date": "12-11",
-    "value": 4.78
+    "value": 4.74
+   },
+   {
+    "date": "12-14",
+    "value": 4.74
+   },
+   {
+    "date": "12-15",
+    "value": 4.74
    }
   ]
  },
  {
-  "value": 2.8,
+  "value": 2.79,
   "change1d": 0.0,
-  "change5d": -10.0,
-  "change20d": -11.0,
-  "change60d": 12.0,
+  "change5d": -9.0,
+  "change20d": -10.0,
+  "change60d": 16.0,
   "percentile": 96,
   "id": "us10yreal",
   "name": "美国10年期实际利率",
@@ -533,14 +533,6 @@
   "stale": false,
   "invalidation": "若黄金在实际利率维持高位的情况下持续上涨超过20日,实际利率-黄金负相关框架视为阶段性失效。",
   "history": [
-   {
-    "date": "09-21",
-    "value": 2.62
-   },
-   {
-    "date": "09-22",
-    "value": 2.63
-   },
    {
     "date": "09-23",
     "value": 2.76
@@ -771,16 +763,24 @@
    },
    {
     "date": "12-11",
-    "value": 2.8
+    "value": 2.79
+   },
+   {
+    "date": "12-14",
+    "value": 2.79
+   },
+   {
+    "date": "12-15",
+    "value": 2.79
    }
   ]
  },
  {
-  "value": 2.09,
-  "change1d": -4.0,
-  "change5d": -2.0,
-  "change20d": -15.0,
-  "change60d": -24.0,
+  "value": 2.08,
+  "change1d": 0.0,
+  "change5d": -5.0,
+  "change20d": -13.0,
+  "change60d": -25.0,
   "percentile": 2,
   "id": "us10ybe",
   "name": "美国10年期盈亏平衡通胀",
@@ -791,14 +791,6 @@
   "status": "EXTREME",
   "stale": false,
   "history": [
-   {
-    "date": "09-21",
-    "value": 2.34
-   },
-   {
-    "date": "09-22",
-    "value": 2.33
-   },
    {
     "date": "09-23",
     "value": 2.35
@@ -1030,6 +1022,14 @@
    {
     "date": "12-11",
     "value": 2.09
+   },
+   {
+    "date": "12-14",
+    "value": 2.08
+   },
+   {
+    "date": "12-15",
+    "value": 2.08
    }
   ]
  },
@@ -1049,14 +1049,6 @@
   "status": "EXTREME",
   "stale": false,
   "history": [
-   {
-    "date": "09-21",
-    "value": 3.88
-   },
-   {
-    "date": "09-22",
-    "value": 3.88
-   },
    {
     "date": "09-23",
     "value": 3.88
@@ -1288,14 +1280,22 @@
    {
     "date": "12-11",
     "value": 4.14
+   },
+   {
+    "date": "12-14",
+    "value": 4.14
+   },
+   {
+    "date": "12-15",
+    "value": 4.14
    }
   ]
  },
  {
-  "value": 4.7,
+  "value": 4.69,
   "change1d": 0.0,
-  "change5d": 3.0,
-  "change20d": 5.0,
+  "change5d": -2.0,
+  "change20d": 9.0,
   "change60d": 26.0,
   "percentile": 81,
   "id": "fedpath",
@@ -1307,14 +1307,6 @@
   "status": "NORMAL",
   "stale": false,
   "history": [
-   {
-    "date": "09-21",
-    "value": 4.45
-   },
-   {
-    "date": "09-22",
-    "value": 4.43
-   },
    {
     "date": "09-23",
     "value": 4.49
@@ -1545,35 +1537,35 @@
    },
    {
     "date": "12-11",
-    "value": 4.7
+    "value": 4.69
+   },
+   {
+    "date": "12-14",
+    "value": 4.69
+   },
+   {
+    "date": "12-15",
+    "value": 4.69
    }
   ]
  },
  {
-  "value": 0.6,
+  "value": 0.56,
   "change1d": 0.0,
-  "change5d": -3.3,
-  "change20d": -12.6,
-  "change60d": -3.6,
-  "percentile": 50,
+  "change5d": -5.7,
+  "change20d": -18.7,
+  "change60d": -1.4,
+  "percentile": 46,
   "id": "termprem",
   "name": "美债10Y期限溢价",
   "category": "rates",
   "priority": "P0",
   "unit": "%",
   "description": "期限溢价显著走阔,是本轮长端收益率上行的核心来源。",
-  "status": "NORMAL",
+  "status": "ELEVATED",
   "stale": false,
   "invalidation": "若期限溢价在供给落地后快速回落>20bp,本轮利率冲击视为阶段性结束。",
   "history": [
-   {
-    "date": "09-21",
-    "value": 0.576
-   },
-   {
-    "date": "09-22",
-    "value": 0.572
-   },
    {
     "date": "09-23",
     "value": 0.642
@@ -1804,17 +1796,25 @@
    },
    {
     "date": "12-11",
-    "value": 0.596
+    "value": 0.558
+   },
+   {
+    "date": "12-14",
+    "value": 0.558
+   },
+   {
+    "date": "12-15",
+    "value": 0.558
    }
   ]
  },
  {
-  "value": 5.3,
+  "value": 5.26,
   "change1d": 0.0,
-  "change5d": -7.0,
-  "change20d": -17.0,
-  "change60d": -4.0,
-  "percentile": 93,
+  "change5d": -12.0,
+  "change20d": -20.0,
+  "change60d": -3.0,
+  "percentile": 91,
   "id": "us30y",
   "name": "美国30年期国债收益率",
   "category": "rates",
@@ -1824,14 +1824,6 @@
   "status": "ELEVATED",
   "stale": false,
   "history": [
-   {
-    "date": "09-21",
-    "value": 5.29
-   },
-   {
-    "date": "09-22",
-    "value": 5.29
-   },
    {
     "date": "09-23",
     "value": 5.4
@@ -2062,15 +2054,23 @@
    },
    {
     "date": "12-11",
-    "value": 5.3
+    "value": 5.26
+   },
+   {
+    "date": "12-14",
+    "value": 5.26
+   },
+   {
+    "date": "12-15",
+    "value": 5.26
    }
   ]
  },
  {
   "value": 0.14,
-  "change1d": -1.0,
-  "change5d": -8.0,
-  "change20d": -13.0,
+  "change1d": 0.0,
+  "change5d": -4.0,
+  "change20d": -16.0,
   "change60d": -11.0,
   "percentile": 29,
   "id": "t2s10s",
@@ -2082,14 +2082,6 @@
   "status": "ELEVATED",
   "stale": false,
   "history": [
-   {
-    "date": "09-21",
-    "value": 0.2
-   },
-   {
-    "date": "09-22",
-    "value": 0.25
-   },
    {
     "date": "09-23",
     "value": 0.26
@@ -2321,6 +2313,14 @@
    {
     "date": "12-11",
     "value": 0.14
+   },
+   {
+    "date": "12-14",
+    "value": 0.14
+   },
+   {
+    "date": "12-15",
+    "value": 0.14
    }
   ]
  },
@@ -2405,29 +2405,21 @@
   "stale": true
  },
  {
-  "value": 4.15,
+  "value": 4.13,
   "change1d": 0.0,
-  "change5d": 24.0,
-  "change20d": 25.0,
-  "change60d": 30.0,
-  "percentile": 40,
+  "change5d": 22.0,
+  "change20d": 21.0,
+  "change60d": 26.0,
+  "percentile": 39,
   "id": "sofr",
   "name": "SOFR",
   "category": "rates",
   "priority": "P3",
   "unit": "%",
   "description": "美元隔夜融资利率平稳,无回购市场压力迹象。",
-  "status": "EXTREME",
+  "status": "ELEVATED",
   "stale": false,
   "history": [
-   {
-    "date": "09-21",
-    "value": 3.85
-   },
-   {
-    "date": "09-22",
-    "value": 3.87
-   },
    {
     "date": "09-23",
     "value": 3.87
@@ -2658,7 +2650,15 @@
    },
    {
     "date": "12-11",
-    "value": 4.15
+    "value": 4.13
+   },
+   {
+    "date": "12-14",
+    "value": 4.13
+   },
+   {
+    "date": "12-15",
+    "value": 4.13
    }
   ]
  },
@@ -2678,14 +2678,6 @@
   "status": "ELEVATED",
   "stale": false,
   "history": [
-   {
-    "date": "09-21",
-    "value": 3.05
-   },
-   {
-    "date": "09-22",
-    "value": 3.05
-   },
    {
     "date": "09-23",
     "value": 3.05
@@ -2916,6 +2908,14 @@
    },
    {
     "date": "12-11",
+    "value": 2.755
+   },
+   {
+    "date": "12-14",
+    "value": 2.755
+   },
+   {
+    "date": "12-15",
     "value": 2.755
    }
   ]
@@ -2937,14 +2937,6 @@
   "stale": false,
   "history": [
    {
-    "date": "09-21",
-    "value": 3.474
-   },
-   {
-    "date": "09-22",
-    "value": 3.474
-   },
-   {
     "date": "09-23",
     "value": 3.474
    },
@@ -3175,16 +3167,24 @@
    {
     "date": "12-11",
     "value": 3.416
+   },
+   {
+    "date": "12-14",
+    "value": 3.416
+   },
+   {
+    "date": "12-15",
+    "value": 3.416
    }
   ]
  },
  {
-  "value": 105.51,
-  "change1d": -0.15,
-  "change5d": 0.58,
-  "change20d": 2.03,
-  "change60d": 5.28,
-  "percentile": 86,
+  "value": 106.02,
+  "change1d": 0.1,
+  "change5d": 1.22,
+  "change20d": 2.45,
+  "change60d": 5.39,
+  "percentile": 89,
   "id": "dxy",
   "name": "美元指数",
   "category": "fx",
@@ -3195,14 +3195,6 @@
   "stale": false,
   "invalidation": "若美元随利率回升而修复,背离解除;若持续走弱,则指向财政信用溢价与资金流出主导。",
   "history": [
-   {
-    "date": "09-21",
-    "value": 100.43
-   },
-   {
-    "date": "09-22",
-    "value": 100.6
-   },
    {
     "date": "09-23",
     "value": 101.1
@@ -3434,33 +3426,33 @@
    {
     "date": "12-11",
     "value": 105.51
+   },
+   {
+    "date": "12-14",
+    "value": 105.92
+   },
+   {
+    "date": "12-15",
+    "value": 106.022
    }
   ]
  },
  {
-  "value": 6.68,
-  "change1d": 0.06,
-  "change5d": 0.27,
-  "change20d": 0.12,
-  "change60d": -0.44,
-  "percentile": 5,
+  "value": 6.7,
+  "change1d": 0.33,
+  "change5d": 0.51,
+  "change20d": 0.54,
+  "change60d": 0.07,
+  "percentile": 7,
   "id": "usdcny",
   "name": "美元兑人民币",
   "category": "fx",
   "priority": "P1",
   "unit": "",
   "description": "人民币随美元走弱小幅升值,波动可控。",
-  "status": "EXTREME",
+  "status": "ELEVATED",
   "stale": false,
   "history": [
-   {
-    "date": "09-21",
-    "value": 6.698
-   },
-   {
-    "date": "09-22",
-    "value": 6.695
-   },
    {
     "date": "09-23",
     "value": 6.7
@@ -3692,16 +3684,24 @@
    {
     "date": "12-11",
     "value": 6.678
+   },
+   {
+    "date": "12-14",
+    "value": 6.678
+   },
+   {
+    "date": "12-15",
+    "value": 6.7
    }
   ]
  },
  {
-  "value": 1.08,
-  "change1d": -1.19,
-  "change5d": -0.47,
-  "change20d": -2.61,
-  "change60d": -6.22,
-  "percentile": 17,
+  "value": 1.07,
+  "change1d": -0.5,
+  "change5d": -1.29,
+  "change20d": -2.43,
+  "change60d": -6.4,
+  "percentile": 14,
   "id": "eurusd",
   "name": "欧元兑美元",
   "category": "fx",
@@ -3711,14 +3711,6 @@
   "status": "ELEVATED",
   "stale": false,
   "history": [
-   {
-    "date": "09-21",
-    "value": 1.148
-   },
-   {
-    "date": "09-22",
-    "value": 1.146
-   },
    {
     "date": "09-23",
     "value": 1.145
@@ -3950,16 +3942,24 @@
    {
     "date": "12-11",
     "value": 1.076
+   },
+   {
+    "date": "12-14",
+    "value": 1.078
+   },
+   {
+    "date": "12-15",
+    "value": 1.073
    }
   ]
  },
  {
-  "value": 161.56,
-  "change1d": 0.29,
-  "change5d": 0.39,
-  "change20d": 1.05,
-  "change60d": 3.48,
-  "percentile": 96,
+  "value": 161.91,
+  "change1d": 0.31,
+  "change5d": 0.99,
+  "change20d": 1.5,
+  "change60d": 2.89,
+  "percentile": 97,
   "id": "usdjpy",
   "name": "美元兑日元",
   "category": "fx",
@@ -3969,14 +3969,6 @@
   "status": "EXTREME",
   "stale": false,
   "history": [
-   {
-    "date": "09-21",
-    "value": 157.046
-   },
-   {
-    "date": "09-22",
-    "value": 157.369
-   },
    {
     "date": "09-23",
     "value": 157.464
@@ -4208,11 +4200,19 @@
    {
     "date": "12-11",
     "value": 161.56
+   },
+   {
+    "date": "12-14",
+    "value": 161.41
+   },
+   {
+    "date": "12-15",
+    "value": 161.913
    }
   ]
  },
  {
-  "value": 6.68,
+  "value": 6.7,
   "change1d": 0.0,
   "change5d": 0.0,
   "change20d": 0.0,
@@ -4228,18 +4228,18 @@
   "stale": false,
   "history": [
    {
-    "date": "12-11",
-    "value": 6.684
+    "date": "12-15",
+    "value": 6.705
    }
   ]
  },
  {
-  "value": 1.29,
-  "change1d": -1.09,
-  "change5d": -0.45,
-  "change20d": -2.45,
-  "change60d": -3.37,
-  "percentile": 31,
+  "value": 1.28,
+  "change1d": -0.64,
+  "change5d": -1.26,
+  "change20d": -2.66,
+  "change60d": -4.01,
+  "percentile": 28,
   "id": "gbpusd",
   "name": "英镑兑美元",
   "category": "fx",
@@ -4249,14 +4249,6 @@
   "status": "ELEVATED",
   "stale": false,
   "history": [
-   {
-    "date": "09-21",
-    "value": 1.339
-   },
-   {
-    "date": "09-22",
-    "value": 1.337
-   },
    {
     "date": "09-23",
     "value": 1.334
@@ -4488,33 +4480,33 @@
    {
     "date": "12-11",
     "value": 1.291
+   },
+   {
+    "date": "12-14",
+    "value": 1.292
+   },
+   {
+    "date": "12-15",
+    "value": 1.283
    }
   ]
  },
  {
   "value": 0.65,
-  "change1d": -1.64,
-  "change5d": -1.93,
-  "change20d": -4.62,
-  "change60d": -8.75,
-  "percentile": 23,
+  "change1d": -1.1,
+  "change5d": -1.95,
+  "change20d": -4.24,
+  "change60d": -9.37,
+  "percentile": 18,
   "id": "audusd",
   "name": "澳元兑美元",
   "category": "fx",
   "priority": "P3",
   "unit": "",
   "description": "商品货币受铜价与中国需求改善支撑。",
-  "status": "EXTREME",
+  "status": "ELEVATED",
   "stale": false,
   "history": [
-   {
-    "date": "09-21",
-    "value": 0.712
-   },
-   {
-    "date": "09-22",
-    "value": 0.712
-   },
    {
     "date": "09-23",
     "value": 0.711
@@ -4746,6 +4738,14 @@
    {
     "date": "12-11",
     "value": 0.649
+   },
+   {
+    "date": "12-14",
+    "value": 0.652
+   },
+   {
+    "date": "12-15",
+    "value": 0.645
    }
   ]
  },
@@ -4765,14 +4765,6 @@
   "status": "EXTREME",
   "stale": false,
   "history": [
-   {
-    "date": "09-21",
-    "value": 4.023
-   },
-   {
-    "date": "09-22",
-    "value": 4.023
-   },
    {
     "date": "09-23",
     "value": 4.023
@@ -5003,6 +4995,14 @@
    },
    {
     "date": "12-11",
+    "value": 4.081
+   },
+   {
+    "date": "12-14",
+    "value": 4.081
+   },
+   {
+    "date": "12-15",
     "value": 4.081
    }
   ]
@@ -5024,14 +5024,6 @@
   "stale": false,
   "history": [
    {
-    "date": "09-21",
-    "value": 2.789
-   },
-   {
-    "date": "09-22",
-    "value": 2.789
-   },
-   {
     "date": "09-23",
     "value": 2.789
    },
@@ -5261,6 +5253,14 @@
    },
    {
     "date": "12-11",
+    "value": 2.87
+   },
+   {
+    "date": "12-14",
+    "value": 2.87
+   },
+   {
+    "date": "12-15",
     "value": 2.87
    }
   ]
@@ -5282,14 +5282,6 @@
   "stale": false,
   "history": [
    {
-    "date": "09-21",
-    "value": 3.142
-   },
-   {
-    "date": "09-22",
-    "value": 3.142
-   },
-   {
     "date": "09-23",
     "value": 3.142
    },
@@ -5519,6 +5511,14 @@
    },
    {
     "date": "12-11",
+    "value": 3.261
+   },
+   {
+    "date": "12-14",
+    "value": 3.261
+   },
+   {
+    "date": "12-15",
     "value": 3.261
    }
   ]
@@ -5557,10 +5557,10 @@
  },
  {
   "value": 2.09,
-  "change1d": -3.0,
-  "change5d": -1.0,
-  "change20d": -9.0,
-  "change60d": -26.0,
+  "change1d": 0.0,
+  "change5d": -4.0,
+  "change20d": -7.0,
+  "change60d": -25.0,
   "percentile": 2,
   "id": "infl5y5y",
   "name": "美国5y5y通胀互换",
@@ -5571,14 +5571,6 @@
   "status": "EXTREME",
   "stale": false,
   "history": [
-   {
-    "date": "09-21",
-    "value": 2.35
-   },
-   {
-    "date": "09-22",
-    "value": 2.34
-   },
    {
     "date": "09-23",
     "value": 2.36
@@ -5810,16 +5802,24 @@
    {
     "date": "12-11",
     "value": 2.09
+   },
+   {
+    "date": "12-14",
+    "value": 2.09
+   },
+   {
+    "date": "12-15",
+    "value": 2.09
    }
   ]
  },
  {
-  "value": 620.4,
-  "change1d": -3.22,
-  "change5d": -5.22,
-  "change20d": -9.66,
-  "change60d": -17.19,
-  "percentile": 74,
+  "value": 616.97,
+  "change1d": -0.0,
+  "change5d": -4.54,
+  "change20d": -8.1,
+  "change60d": -16.04,
+  "percentile": 73,
   "id": "crb",
   "name": "CRB商品指数",
   "category": "inflation",
@@ -5829,14 +5829,6 @@
   "status": "ELEVATED",
   "stale": false,
   "history": [
-   {
-    "date": "09-21",
-    "value": 738.03
-   },
-   {
-    "date": "09-22",
-    "value": 734.8
-   },
    {
     "date": "09-23",
     "value": 741.41
@@ -6068,6 +6060,14 @@
    {
     "date": "12-11",
     "value": 620.4
+   },
+   {
+    "date": "12-14",
+    "value": 616.97
+   },
+   {
+    "date": "12-15",
+    "value": 616.966
    }
   ]
  },
@@ -6136,29 +6136,21 @@
   "stale": true
  },
  {
-  "value": 1.1,
+  "value": 0.5,
   "change1d": 0.0,
   "change5d": 0.0,
-  "change20d": 0.0,
-  "change60d": 0.7,
-  "percentile": 30,
+  "change20d": -0.6,
+  "change60d": 0.1,
+  "percentile": 10,
   "id": "retail",
   "name": "社会消费品零售总额(同比)",
   "category": "growth",
   "priority": "P2",
   "unit": "%YoY",
   "description": "消费温和修复,弹性仍受收入预期约束。",
-  "status": "NORMAL",
+  "status": "ELEVATED",
   "stale": false,
   "history": [
-   {
-    "date": "09-21",
-    "value": 0.4
-   },
-   {
-    "date": "09-22",
-    "value": 0.4
-   },
    {
     "date": "09-23",
     "value": 0.4
@@ -6353,43 +6345,51 @@
    },
    {
     "date": "11-30",
-    "value": 1.1
+    "value": 0.5
    },
    {
     "date": "12-01",
-    "value": 1.1
+    "value": 0.5
    },
    {
     "date": "12-02",
-    "value": 1.1
+    "value": 0.5
    },
    {
     "date": "12-03",
-    "value": 1.1
+    "value": 0.5
    },
    {
     "date": "12-04",
-    "value": 1.1
+    "value": 0.5
    },
    {
     "date": "12-07",
-    "value": 1.1
+    "value": 0.5
    },
    {
     "date": "12-08",
-    "value": 1.1
+    "value": 0.5
    },
    {
     "date": "12-09",
-    "value": 1.1
+    "value": 0.5
    },
    {
     "date": "12-10",
-    "value": 1.1
+    "value": 0.5
    },
    {
     "date": "12-11",
-    "value": 1.1
+    "value": 0.5
+   },
+   {
+    "date": "12-14",
+    "value": 0.5
+   },
+   {
+    "date": "12-15",
+    "value": 0.5
    }
   ]
  },
@@ -6426,14 +6426,6 @@
   "stale": false,
   "history": [
    {
-    "date": "09-21",
-    "value": 3.0
-   },
-   {
-    "date": "09-22",
-    "value": 3.0
-   },
-   {
     "date": "09-23",
     "value": 3.0
    },
@@ -6663,6 +6655,14 @@
    },
    {
     "date": "12-11",
+    "value": 144.0
+   },
+   {
+    "date": "12-14",
+    "value": 144.0
+   },
+   {
+    "date": "12-15",
     "value": 144.0
    }
   ]
@@ -6684,14 +6684,6 @@
   "stale": false,
   "history": [
    {
-    "date": "09-21",
-    "value": 4.2
-   },
-   {
-    "date": "09-22",
-    "value": 4.2
-   },
-   {
     "date": "09-23",
     "value": 4.2
    },
@@ -6921,6 +6913,14 @@
    },
    {
     "date": "12-11",
+    "value": 4.1
+   },
+   {
+    "date": "12-14",
+    "value": 4.1
+   },
+   {
+    "date": "12-15",
     "value": 4.1
    }
   ]
@@ -6958,12 +6958,12 @@
   "stale": true
  },
  {
-  "value": -1.15,
+  "value": -1.03,
   "change1d": 0.0,
-  "change5d": -0.34,
-  "change20d": -1.15,
-  "change60d": -1.38,
-  "percentile": 27,
+  "change5d": -0.31,
+  "change20d": -1.03,
+  "change60d": -1.24,
+  "percentile": 29,
   "id": "inddemand",
   "name": "工业品需求(合成指标)",
   "category": "growth",
@@ -7038,14 +7038,6 @@
   "stale": false,
   "history": [
    {
-    "date": "09-21",
-    "value": -0.52
-   },
-   {
-    "date": "09-22",
-    "value": -0.52
-   },
-   {
     "date": "09-23",
     "value": -0.52
    },
@@ -7275,6 +7267,14 @@
    },
    {
     "date": "12-11",
+    "value": -0.422
+   },
+   {
+    "date": "12-14",
+    "value": -0.422
+   },
+   {
+    "date": "12-15",
     "value": -0.422
    }
   ]
@@ -7285,7 +7285,7 @@
   "change5d": 0.08,
   "change20d": -0.23,
   "change60d": -0.05,
-  "percentile": 51,
+  "percentile": 52,
   "id": "fedbs",
   "name": "美联储资产负债表",
   "category": "liquidity",
@@ -7295,14 +7295,6 @@
   "status": "NORMAL",
   "stale": false,
   "history": [
-   {
-    "date": "09-21",
-    "value": 6746548.0
-   },
-   {
-    "date": "09-22",
-    "value": 6746548.0
-   },
    {
     "date": "09-23",
     "value": 6747704.0
@@ -7534,16 +7526,24 @@
    {
     "date": "12-11",
     "value": 6743107.0
+   },
+   {
+    "date": "12-14",
+    "value": 6743107.0
+   },
+   {
+    "date": "12-15",
+    "value": 6743107.0
    }
   ]
  },
  {
-  "value": 0.38,
-  "change1d": -85.78,
-  "change5d": -25.4,
-  "change20d": 15.69,
-  "change60d": -34.72,
-  "percentile": 9,
+  "value": 0.33,
+  "change1d": 0.0,
+  "change5d": -31.6,
+  "change20d": -6.27,
+  "change60d": -27.37,
+  "percentile": 7,
   "id": "rrp",
   "name": "美联储隔夜逆回购(RRP)",
   "category": "liquidity",
@@ -7553,14 +7553,6 @@
   "status": "ELEVATED",
   "stale": false,
   "history": [
-   {
-    "date": "09-21",
-    "value": 0.582
-   },
-   {
-    "date": "09-22",
-    "value": 0.453
-   },
    {
     "date": "09-23",
     "value": 0.461
@@ -7792,6 +7784,14 @@
    {
     "date": "12-11",
     "value": 0.376
+   },
+   {
+    "date": "12-14",
+    "value": 0.329
+   },
+   {
+    "date": "12-15",
+    "value": 0.329
    }
   ]
  },
@@ -7812,19 +7812,19 @@
   "stale": false
  },
  {
-  "value": -1.43,
+  "value": -0.25,
   "change1d": 0.0,
-  "change5d": -0.43,
-  "change20d": -1.43,
-  "change60d": -1.72,
-  "percentile": 21,
+  "change5d": -0.07,
+  "change20d": -0.25,
+  "change60d": -0.3,
+  "percentile": 45,
   "id": "riskappetite",
   "name": "全球风险偏好指数",
   "category": "liquidity",
   "priority": "P1",
   "unit": "idx",
   "description": "风险偏好走弱,但弱化程度与股票回撤不完全匹配。",
-  "status": "ELEVATED",
+  "status": "NORMAL",
   "stale": false
  },
  {
@@ -7844,12 +7844,12 @@
   "stale": false
  },
  {
-  "value": 376.0,
+  "value": 380.0,
   "change1d": 0.0,
-  "change5d": 21.0,
-  "change20d": 53.0,
-  "change60d": 108.0,
-  "percentile": 97,
+  "change5d": 20.0,
+  "change20d": 37.0,
+  "change60d": 112.0,
+  "percentile": 98,
   "id": "hyspread",
   "name": "美国高收益债信用利差",
   "category": "credit",
@@ -7860,14 +7860,6 @@
   "stale": false,
   "invalidation": "若利差5日内快速走阔超过50bp,背离解除,情景转向风险收缩。",
   "history": [
-   {
-    "date": "09-21",
-    "value": 266.0
-   },
-   {
-    "date": "09-22",
-    "value": 268.0
-   },
    {
     "date": "09-23",
     "value": 273.0
@@ -8098,17 +8090,25 @@
    },
    {
     "date": "12-11",
-    "value": 376.0
+    "value": 380.0
+   },
+   {
+    "date": "12-14",
+    "value": 380.0
+   },
+   {
+    "date": "12-15",
+    "value": 380.0
    }
   ]
  },
  {
-  "value": 97.0,
+  "value": 99.0,
   "change1d": 0.0,
-  "change5d": 3.0,
-  "change20d": 8.0,
-  "change60d": 20.0,
-  "percentile": 89,
+  "change5d": 4.0,
+  "change20d": 7.0,
+  "change60d": 22.0,
+  "percentile": 93,
   "id": "igspread",
   "name": "美国投资级信用利差",
   "category": "credit",
@@ -8118,14 +8118,6 @@
   "status": "ELEVATED",
   "stale": false,
   "history": [
-   {
-    "date": "09-21",
-    "value": 77.0
-   },
-   {
-    "date": "09-22",
-    "value": 77.0
-   },
    {
     "date": "09-23",
     "value": 77.0
@@ -8356,34 +8348,34 @@
    },
    {
     "date": "12-11",
-    "value": 97.0
+    "value": 99.0
+   },
+   {
+    "date": "12-14",
+    "value": 99.0
+   },
+   {
+    "date": "12-15",
+    "value": 99.0
    }
   ]
  },
  {
-  "value": 26.23,
+  "value": 23.25,
   "change1d": 0.0,
-  "change5d": 4.56,
-  "change20d": 6.93,
-  "change60d": 11.42,
-  "percentile": 95,
+  "change5d": 1.42,
+  "change20d": -2.21,
+  "change60d": 9.04,
+  "percentile": 89,
   "id": "vix",
   "name": "VIX指数",
   "category": "credit",
   "priority": "P1",
   "unit": "idx",
   "description": "股票波动率抬升,但远未到恐慌区间。",
-  "status": "EXTREME",
+  "status": "ELEVATED",
   "stale": false,
   "history": [
-   {
-    "date": "09-21",
-    "value": 14.87
-   },
-   {
-    "date": "09-22",
-    "value": 14.21
-   },
    {
     "date": "09-23",
     "value": 15.18
@@ -8614,17 +8606,25 @@
    },
    {
     "date": "12-11",
-    "value": 26.23
+    "value": 23.25
+   },
+   {
+    "date": "12-14",
+    "value": 23.25
+   },
+   {
+    "date": "12-15",
+    "value": 23.25
    }
   ]
  },
  {
-  "value": 87.59,
-  "change1d": 1.5,
-  "change5d": -2.84,
-  "change20d": -11.2,
-  "change60d": 6.95,
-  "percentile": 43,
+  "value": 92.36,
+  "change1d": 0.0,
+  "change5d": -1.15,
+  "change20d": -9.52,
+  "change60d": 13.8,
+  "percentile": 52,
   "id": "move",
   "name": "MOVE利率波动率指数",
   "category": "credit",
@@ -8634,14 +8634,6 @@
   "status": "NORMAL",
   "stale": false,
   "history": [
-   {
-    "date": "09-21",
-    "value": 81.2
-   },
-   {
-    "date": "09-22",
-    "value": 78.56
-   },
    {
     "date": "09-23",
     "value": 95.45
@@ -8873,15 +8865,23 @@
    {
     "date": "12-11",
     "value": 87.59
+   },
+   {
+    "date": "12-14",
+    "value": 92.36
+   },
+   {
+    "date": "12-15",
+    "value": 92.36
    }
   ]
  },
  {
-  "value": 3744.0,
-  "change1d": -0.06,
-  "change5d": -1.05,
-  "change20d": -3.67,
-  "change60d": -15.39,
+  "value": 3716.0,
+  "change1d": 0.7,
+  "change5d": -2.15,
+  "change20d": -3.85,
+  "change60d": -15.1,
   "percentile": 59,
   "id": "gold",
   "name": "黄金",
@@ -8893,14 +8893,6 @@
   "stale": false,
   "invalidation": "若金价随实际利率回落而下跌,传统机会成本框架恢复;若继续同涨,确认财政/信用对冲叙事。",
   "history": [
-   {
-    "date": "09-21",
-    "value": 4383.9
-   },
-   {
-    "date": "09-22",
-    "value": 4376.4
-   },
    {
     "date": "09-23",
     "value": 4318.4
@@ -9132,33 +9124,33 @@
    {
     "date": "12-11",
     "value": 3743.7
+   },
+   {
+    "date": "12-14",
+    "value": 3689.6
+   },
+   {
+    "date": "12-15",
+    "value": 3715.6
    }
   ]
  },
  {
-  "value": 77.2,
-  "change1d": -5.75,
-  "change5d": -7.16,
-  "change20d": -12.83,
-  "change60d": -23.03,
-  "percentile": 60,
+  "value": 77.89,
+  "change1d": 0.48,
+  "change5d": -5.35,
+  "change20d": -9.44,
+  "change60d": -17.66,
+  "percentile": 62,
   "id": "oil",
   "name": "原油(WTI)",
   "category": "asset",
   "priority": "P1",
   "unit": "$/bbl",
   "description": "油价温和上行,供给端扰动为主,需求定价有限。",
-  "status": "ELEVATED",
+  "status": "NORMAL",
   "stale": false,
   "history": [
-   {
-    "date": "09-21",
-    "value": 95.78
-   },
-   {
-    "date": "09-22",
-    "value": 94.59
-   },
    {
     "date": "09-23",
     "value": 92.16
@@ -9390,16 +9382,24 @@
    {
     "date": "12-11",
     "value": 77.2
+   },
+   {
+    "date": "12-14",
+    "value": 77.52
+   },
+   {
+    "date": "12-15",
+    "value": 77.89
    }
   ]
  },
  {
-  "value": 5.39,
-  "change1d": -1.57,
-  "change5d": -3.39,
-  "change20d": -11.36,
-  "change60d": -18.53,
-  "percentile": 64,
+  "value": 5.31,
+  "change1d": 1.39,
+  "change5d": -3.53,
+  "change20d": -11.18,
+  "change60d": -21.47,
+  "percentile": 63,
   "id": "copper",
   "name": "铜(LME)",
   "category": "asset",
@@ -9409,14 +9409,6 @@
   "status": "ELEVATED",
   "stale": false,
   "history": [
-   {
-    "date": "09-21",
-    "value": 6.687
-   },
-   {
-    "date": "09-22",
-    "value": 6.76
-   },
    {
     "date": "09-23",
     "value": 6.678
@@ -9648,11 +9640,19 @@
    {
     "date": "12-11",
     "value": 5.389
+   },
+   {
+    "date": "12-14",
+    "value": 5.235
+   },
+   {
+    "date": "12-15",
+    "value": 5.308
    }
   ]
  },
  {
-  "value": 3990.0,
+  "value": 3998.0,
   "change1d": 0.0,
   "change5d": 0.0,
   "change20d": 0.0,
@@ -9668,36 +9668,28 @@
   "stale": false,
   "history": [
    {
-    "date": "12-11",
-    "value": 3989.751
+    "date": "12-15",
+    "value": 3997.886
    }
   ]
  },
  {
-  "value": 26313.0,
-  "change1d": 1.28,
-  "change5d": -2.17,
-  "change20d": -5.84,
-  "change60d": -11.24,
-  "percentile": 78,
+  "value": 25952.0,
+  "change1d": 0.0,
+  "change5d": -2.77,
+  "change20d": -3.89,
+  "change60d": -15.56,
+  "percentile": 77,
   "id": "ndx",
   "name": "纳斯达克100",
   "category": "asset",
   "priority": "P0",
   "unit": "idx",
   "description": "实际利率冲击下长久期成长股估值显著承压,领跌美股。",
-  "status": "ELEVATED",
+  "status": "NORMAL",
   "stale": false,
   "invalidation": "若实际利率回落而纳指继续下跌,则压力来源转向盈利端,利率框架失效。",
   "history": [
-   {
-    "date": "09-21",
-    "value": 30482.35
-   },
-   {
-    "date": "09-22",
-    "value": 30732.4
-   },
    {
     "date": "09-23",
     "value": 30470.289
@@ -9929,33 +9921,33 @@
    {
     "date": "12-11",
     "value": 26312.85
+   },
+   {
+    "date": "12-14",
+    "value": 25951.631
+   },
+   {
+    "date": "12-15",
+    "value": 25951.631
    }
   ]
  },
  {
-  "value": 7066.0,
-  "change1d": 0.28,
-  "change5d": -3.16,
-  "change20d": -6.55,
-  "change60d": -7.64,
-  "percentile": 78,
+  "value": 6985.0,
+  "change1d": 0.0,
+  "change5d": -3.75,
+  "change20d": -4.85,
+  "change60d": -10.05,
+  "percentile": 77,
   "id": "spx",
   "name": "标普500",
   "category": "asset",
   "priority": "P1",
   "unit": "idx",
   "description": "指数回调主要由估值压缩贡献,盈利预期尚稳。",
-  "status": "EXTREME",
+  "status": "ELEVATED",
   "stale": false,
   "history": [
-   {
-    "date": "09-21",
-    "value": 7764.7
-   },
-   {
-    "date": "09-22",
-    "value": 7764.64
-   },
    {
     "date": "09-23",
     "value": 7706.03
@@ -10187,15 +10179,23 @@
    {
     "date": "12-11",
     "value": 7066.17
+   },
+   {
+    "date": "12-14",
+    "value": 6984.58
+   },
+   {
+    "date": "12-15",
+    "value": 6984.58
    }
   ]
  },
  {
-  "value": 110.58,
-  "change1d": 0.06,
-  "change5d": 0.33,
-  "change20d": 0.49,
-  "change60d": 0.95,
+  "value": 110.67,
+  "change1d": 0.0,
+  "change5d": 0.27,
+  "change20d": 0.6,
+  "change60d": 0.96,
   "percentile": 100,
   "id": "cnbond",
   "name": "中国10年期国债期货",
@@ -10206,14 +10206,6 @@
   "status": "EXTREME",
   "stale": false,
   "history": [
-   {
-    "date": "09-21",
-    "value": 109.525
-   },
-   {
-    "date": "09-22",
-    "value": 109.615
-   },
    {
     "date": "09-23",
     "value": 109.56
@@ -10445,6 +10437,14 @@
    {
     "date": "12-11",
     "value": 110.58
+   },
+   {
+    "date": "12-14",
+    "value": 110.665
+   },
+   {
+    "date": "12-15",
+    "value": 110.665
    }
   ]
  },
@@ -10465,29 +10465,21 @@
   "stale": true
  },
  {
-  "value": 2007.0,
-  "change1d": -2.31,
-  "change5d": -1.51,
-  "change20d": -6.23,
-  "change60d": -14.96,
-  "percentile": 51,
+  "value": 1998.0,
+  "change1d": 0.0,
+  "change5d": -2.61,
+  "change20d": -3.94,
+  "change60d": -15.16,
+  "percentile": 48,
   "id": "comidx",
   "name": "南华商品指数",
   "category": "asset",
   "priority": "P2",
   "unit": "idx",
   "description": "商品指数受铜与原油带动走强。",
-  "status": "ELEVATED",
+  "status": "NORMAL",
   "stale": false,
   "history": [
-   {
-    "date": "09-21",
-    "value": 2358.09
-   },
-   {
-    "date": "09-22",
-    "value": 2355.4
-   },
    {
     "date": "09-23",
     "value": 2339.13
@@ -10719,6 +10711,14 @@
    {
     "date": "12-11",
     "value": 2006.63
+   },
+   {
+    "date": "12-14",
+    "value": 1998.4
+   },
+   {
+    "date": "12-15",
+    "value": 1998.4
    }
   ]
  },
@@ -10787,12 +10787,12 @@
   "stale": true
  },
  {
-  "value": 22227.0,
-  "change1d": -0.88,
-  "change5d": -0.2,
-  "change20d": -5.97,
-  "change60d": -10.2,
-  "percentile": 40,
+  "value": 22106.0,
+  "change1d": -1.01,
+  "change5d": -1.98,
+  "change20d": -5.96,
+  "change60d": -11.89,
+  "percentile": 39,
   "id": "hsi",
   "name": "恒生指数",
   "category": "asset",
@@ -10802,14 +10802,6 @@
   "status": "NORMAL",
   "stale": false,
   "history": [
-   {
-    "date": "09-21",
-    "value": 25042.711
-   },
-   {
-    "date": "09-22",
-    "value": 25087.75
-   },
    {
     "date": "09-23",
     "value": 24834.119
@@ -11041,33 +11033,33 @@
    {
     "date": "12-11",
     "value": 22227.41
+   },
+   {
+    "date": "12-14",
+    "value": 22332.369
+   },
+   {
+    "date": "12-15",
+    "value": 22106.01
    }
   ]
  },
  {
-  "value": 57.3,
-  "change1d": 0.53,
-  "change5d": -3.09,
-  "change20d": -5.94,
-  "change60d": -14.52,
-  "percentile": 72,
+  "value": 56.46,
+  "change1d": 0.0,
+  "change5d": -3.36,
+  "change20d": -3.11,
+  "change60d": -18.29,
+  "percentile": 69,
   "id": "em",
   "name": "新兴市场股指(MSCI EM)",
   "category": "asset",
   "priority": "P3",
   "unit": "idx",
   "description": "美元走弱为新兴市场提供喘息。",
-  "status": "ELEVATED",
+  "status": "NORMAL",
   "stale": false,
   "history": [
-   {
-    "date": "09-21",
-    "value": 68.83
-   },
-   {
-    "date": "09-22",
-    "value": 69.1
-   },
    {
     "date": "09-23",
     "value": 67.71
@@ -11299,16 +11291,24 @@
    {
     "date": "12-11",
     "value": 57.3
+   },
+   {
+    "date": "12-14",
+    "value": 56.46
+   },
+   {
+    "date": "12-15",
+    "value": 56.46
    }
   ]
  },
  {
-  "value": 78.86,
-  "change1d": 0.47,
-  "change5d": -4.83,
-  "change20d": -3.41,
-  "change60d": -17.41,
-  "percentile": 70,
+  "value": 75.91,
+  "change1d": 0.0,
+  "change5d": -6.85,
+  "change20d": -4.6,
+  "change60d": -22.41,
+  "percentile": 66,
   "id": "goldminers",
   "name": "黄金矿业股",
   "category": "asset",
@@ -11318,14 +11318,6 @@
   "status": "NORMAL",
   "stale": false,
   "history": [
-   {
-    "date": "09-21",
-    "value": 94.43
-   },
-   {
-    "date": "09-22",
-    "value": 97.83
-   },
    {
     "date": "09-23",
     "value": 93.56
@@ -11557,6 +11549,14 @@
    {
     "date": "12-11",
     "value": 78.86
+   },
+   {
+    "date": "12-14",
+    "value": 75.91
+   },
+   {
+    "date": "12-15",
+    "value": 75.91
    }
   ]
  },
@@ -11565,7 +11565,7 @@
   "change1d": 0.0,
   "change5d": 0.0,
   "change20d": 0.0,
-  "change60d": -386.0,
+  "change60d": -366.0,
   "percentile": 31,
   "id": "fiscalsupply",
   "name": "美债财政供给压力",
@@ -11577,14 +11577,6 @@
   "stale": false,
   "invalidation": "若财政部下调长端发行占比或买回操作放量,供给冲击逻辑减弱。",
   "history": [
-   {
-    "date": "09-21",
-    "value": 2431.0
-   },
-   {
-    "date": "09-22",
-    "value": 2411.0
-   },
    {
     "date": "09-23",
     "value": 2411.0
@@ -11816,23 +11808,31 @@
    {
     "date": "12-11",
     "value": 2045.0
+   },
+   {
+    "date": "12-14",
+    "value": 2045.0
+   },
+   {
+    "date": "12-15",
+    "value": 2045.0
    }
   ]
  },
  {
-  "value": -1.02,
+  "value": -1.25,
   "change1d": 0.0,
-  "change5d": -0.31,
-  "change20d": -1.02,
-  "change60d": -1.22,
-  "percentile": 29,
+  "change5d": -0.38,
+  "change20d": -1.25,
+  "change60d": -1.5,
+  "percentile": 25,
   "id": "fiscalworry",
   "name": "财政信用担忧指数",
   "category": "risk",
   "priority": "P1",
   "unit": "idx",
   "description": "对美国财政可持续性的担忧升温,正在弱化『利率↑→美元↑』的传统联动。",
-  "status": "NORMAL",
+  "status": "ELEVATED",
   "stale": false
  },
  {
@@ -11852,19 +11852,19 @@
   "stale": true
  },
  {
-  "value": 0.68,
+  "value": 1.28,
   "change1d": 0.0,
-  "change5d": 0.2,
-  "change20d": 0.68,
-  "change60d": 0.81,
-  "percentile": 63,
+  "change5d": 0.38,
+  "change20d": 1.28,
+  "change60d": 1.54,
+  "percentile": 75,
   "id": "debtceiling",
   "name": "债务上限博弈风险",
   "category": "risk",
   "priority": "P3",
   "unit": "idx",
   "description": "短期无到期窗口,风险温和。",
-  "status": "NORMAL",
+  "status": "ELEVATED",
   "stale": false
  }
 ]
