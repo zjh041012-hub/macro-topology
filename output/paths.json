@@ -27,13 +27,13 @@
  },
  {
   "id": "p_auto_3",
-  "title": "标普500 → 美国高收益债信用利差",
+  "title": "美元指数 → 英镑兑美元",
   "nodeIds": [
-   "spx",
-   "hyspread"
+   "dxy",
+   "gbpusd"
   ],
   "edgeIds": [
-   "e_spx_hy"
+   "e_dxy_gbp"
   ],
   "note": "由规则引擎根据20日动量一致性自动识别的激活传导链。"
  }
