@@ -4,9 +4,9 @@
   "text": "美联储政策利率 +0/5D · 43分位"
  },
  "dominantPathId": "p_auto_1",
- "divergenceCount": 1,
- "highRiskCount": 22,
+ "divergenceCount": 0,
+ "highRiskCount": 18,
  "regime": "EXTREME",
- "regimeNote": "自动识别: 1条背离, 22个高风险节点。",
- "updatedAt": "2026-12-17T15:58:36+00:00"
+ "regimeNote": "自动识别: 0条背离, 18个高风险节点。",
+ "updatedAt": "2026-12-18T01:39:21+00:00"
 }
