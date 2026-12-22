@@ -1,12 +1,12 @@
 {
  "topMover": {
   "nodeId": "fedfunds",
-  "text": "美联储政策利率 +0/5D · 43分位"
+  "text": "美联储政策利率 +0/5D · 44分位"
  },
- "dominantPathId": "",
+ "dominantPathId": "p_auto_1",
  "divergenceCount": 0,
  "highRiskCount": 18,
  "regime": "EXTREME",
  "regimeNote": "自动识别: 0条背离, 18个高风险节点。",
- "updatedAt": "2026-12-21T19:20:13+00:00"
+ "updatedAt": "2026-12-22T03:26:47+00:00"
 }
