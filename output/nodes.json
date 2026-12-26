@@ -1552,10 +1552,10 @@
  {
   "value": 0.66,
   "change1d": 0.0,
-  "change5d": 2.6,
-  "change20d": -1.2,
-  "change60d": -25.2,
-  "percentile": 68,
+  "change5d": 2.8,
+  "change20d": -1.0,
+  "change60d": -25.0,
+  "percentile": 69,
   "id": "termprem",
   "name": "美债10Y期限溢价",
   "category": "rates",
@@ -1800,11 +1800,11 @@
    },
    {
     "date": "12-24",
-    "value": 0.662
+    "value": 0.664
    },
    {
     "date": "12-25",
-    "value": 0.662
+    "value": 0.664
    }
   ]
  },
@@ -3438,19 +3438,19 @@
   ]
  },
  {
-  "value": 6.67,
-  "change1d": -0.52,
-  "change5d": -0.52,
-  "change20d": 0.09,
-  "change60d": -0.51,
-  "percentile": 3,
+  "value": 6.71,
+  "change1d": 0.0,
+  "change5d": 0.0,
+  "change20d": 0.62,
+  "change60d": 0.01,
+  "percentile": 9,
   "id": "usdcny",
   "name": "美元兑人民币",
   "category": "fx",
   "priority": "P1",
   "unit": "",
   "description": "人民币随美元走弱小幅升值,波动可控。",
-  "status": "EXTREME",
+  "status": "ELEVATED",
   "stale": false,
   "history": [
    {
@@ -3691,17 +3691,17 @@
    },
    {
     "date": "12-25",
-    "value": 6.67
+    "value": 6.705
    }
   ]
  },
  {
   "value": 1.07,
-  "change1d": 0.39,
-  "change5d": -0.14,
-  "change20d": -2.34,
-  "change60d": -4.75,
-  "percentile": 14,
+  "change1d": 0.0,
+  "change5d": -0.52,
+  "change20d": -2.71,
+  "change60d": -5.11,
+  "percentile": 12,
   "id": "eurusd",
   "name": "欧元兑美元",
   "category": "fx",
@@ -3949,16 +3949,16 @@
    },
    {
     "date": "12-25",
-    "value": 1.072
+    "value": 1.067
    }
   ]
  },
  {
-  "value": 161.8,
-  "change1d": -0.01,
+  "value": 161.81,
+  "change1d": 0.0,
   "change5d": 0.19,
-  "change20d": 1.58,
-  "change60d": 2.45,
+  "change20d": 1.59,
+  "change60d": 2.46,
   "percentile": 97,
   "id": "usdjpy",
   "name": "美元兑日元",
@@ -4207,7 +4207,7 @@
    },
    {
     "date": "12-25",
-    "value": 161.8
+    "value": 161.809
    }
   ]
  },
@@ -4235,11 +4235,11 @@
  },
  {
   "value": 1.28,
-  "change1d": 0.32,
-  "change5d": -0.01,
-  "change20d": -2.41,
-  "change60d": -3.09,
-  "percentile": 26,
+  "change1d": 0.0,
+  "change5d": -0.33,
+  "change20d": -2.72,
+  "change60d": -3.4,
+  "percentile": 24,
   "id": "gbpusd",
   "name": "英镑兑美元",
   "category": "fx",
@@ -4487,17 +4487,17 @@
    },
    {
     "date": "12-25",
-    "value": 1.279
+    "value": 1.275
    }
   ]
  },
  {
   "value": 0.65,
-  "change1d": 0.35,
-  "change5d": 1.24,
-  "change20d": -1.66,
-  "change60d": -5.82,
-  "percentile": 33,
+  "change1d": 0.0,
+  "change5d": 0.89,
+  "change20d": -2.0,
+  "change60d": -6.14,
+  "percentile": 27,
   "id": "audusd",
   "name": "澳元兑美元",
   "category": "fx",
@@ -4745,7 +4745,7 @@
    },
    {
     "date": "12-25",
-    "value": 0.653
+    "value": 0.65
    }
   ]
  },
