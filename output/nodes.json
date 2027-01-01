@@ -1550,19 +1550,19 @@
   ]
  },
  {
-  "value": 0.71,
+  "value": 0.79,
   "change1d": 0.0,
-  "change5d": 4.9,
-  "change20d": 8.3,
-  "change60d": -19.0,
-  "percentile": 81,
+  "change5d": 13.0,
+  "change20d": 16.4,
+  "change60d": -10.9,
+  "percentile": 95,
   "id": "termprem",
   "name": "美债10Y期限溢价",
   "category": "rates",
   "priority": "P0",
   "unit": "%",
   "description": "期限溢价显著走阔,是本轮长端收益率上行的核心来源。",
-  "status": "NORMAL",
+  "status": "EXTREME",
   "stale": false,
   "invalidation": "若期限溢价在供给落地后快速回落>20bp,本轮利率冲击视为阶段性结束。",
   "history": [
@@ -1800,11 +1800,11 @@
    },
    {
     "date": "12-31",
-    "value": 0.712
+    "value": 0.794
    },
    {
     "date": "01-01",
-    "value": 0.712
+    "value": 0.794
    }
   ]
  },
@@ -3179,10 +3179,10 @@
   ]
  },
  {
-  "value": 107.45,
+  "value": 107.44,
   "change1d": 0.0,
-  "change5d": 1.31,
-  "change20d": 2.43,
+  "change5d": 1.3,
+  "change20d": 2.42,
   "change60d": 5.12,
   "percentile": 95,
   "id": "dxy",
@@ -3429,11 +3429,11 @@
    },
    {
     "date": "12-31",
-    "value": 107.447
+    "value": 107.44
    },
    {
     "date": "01-01",
-    "value": 107.447
+    "value": 107.44
    }
   ]
  },
@@ -3697,11 +3697,11 @@
  },
  {
   "value": 1.06,
-  "change1d": 0.0,
-  "change5d": -0.73,
-  "change20d": -2.0,
-  "change60d": -5.49,
-  "percentile": 11,
+  "change1d": -0.43,
+  "change5d": -1.15,
+  "change20d": -2.42,
+  "change60d": -5.9,
+  "percentile": 10,
   "id": "eurusd",
   "name": "欧元兑美元",
   "category": "fx",
@@ -3949,17 +3949,17 @@
    },
    {
     "date": "01-01",
-    "value": 1.06
+    "value": 1.055
    }
   ]
  },
  {
-  "value": 162.43,
-  "change1d": 0.0,
-  "change5d": 0.38,
-  "change20d": 0.93,
-  "change60d": 2.76,
-  "percentile": 98,
+  "value": 162.55,
+  "change1d": 0.08,
+  "change5d": 0.46,
+  "change20d": 1.0,
+  "change60d": 2.84,
+  "percentile": 99,
   "id": "usdjpy",
   "name": "美元兑日元",
   "category": "fx",
@@ -4207,7 +4207,7 @@
    },
    {
     "date": "01-01",
-    "value": 162.427
+    "value": 162.55
    }
   ]
  },
@@ -4228,10 +4228,6 @@
   "stale": false,
   "history": [
    {
-    "date": "12-31",
-    "value": 6.667
-   },
-   {
     "date": "01-01",
     "value": 6.667
    }
@@ -4239,11 +4235,11 @@
  },
  {
   "value": 1.27,
-  "change1d": 0.0,
-  "change5d": -0.39,
-  "change20d": -2.04,
-  "change60d": -3.99,
-  "percentile": 19,
+  "change1d": -0.27,
+  "change5d": -0.65,
+  "change20d": -2.31,
+  "change60d": -4.25,
+  "percentile": 15,
   "id": "gbpusd",
   "name": "英镑兑美元",
   "category": "fx",
@@ -4491,16 +4487,16 @@
    },
    {
     "date": "01-01",
-    "value": 1.27
+    "value": 1.267
    }
   ]
  },
  {
   "value": 0.65,
-  "change1d": 0.1,
+  "change1d": 0.09,
   "change5d": -0.39,
-  "change20d": -2.15,
-  "change60d": -6.91,
+  "change20d": -2.16,
+  "change60d": -6.92,
   "percentile": 21,
   "id": "audusd",
   "name": "澳元兑美元",
@@ -6067,11 +6063,11 @@
    },
    {
     "date": "12-31",
-    "value": 630.472
+    "value": 630.47
    },
    {
     "date": "01-01",
-    "value": 630.472
+    "value": 630.47
    }
   ]
  },
@@ -6962,12 +6958,12 @@
   "stale": true
  },
  {
-  "value": 0.32,
+  "value": 0.29,
   "change1d": 0.0,
-  "change5d": 0.1,
-  "change20d": 0.32,
-  "change60d": 0.38,
-  "percentile": 56,
+  "change5d": 0.09,
+  "change20d": 0.29,
+  "change60d": 0.35,
+  "percentile": 55,
   "id": "inddemand",
   "name": "工业品需求(合成指标)",
   "category": "growth",
@@ -8872,20 +8868,20 @@
    },
    {
     "date": "12-31",
-    "value": 100.294
+    "value": 100.29
    },
    {
     "date": "01-01",
-    "value": 100.294
+    "value": 100.29
    }
   ]
  },
  {
-  "value": 3589.0,
+  "value": 3597.0,
   "change1d": 0.0,
-  "change5d": -1.58,
-  "change20d": -5.14,
-  "change60d": -14.88,
+  "change5d": -1.37,
+  "change20d": -4.93,
+  "change60d": -14.7,
   "percentile": 55,
   "id": "gold",
   "name": "黄金",
@@ -8893,7 +8889,7 @@
   "priority": "P0",
   "unit": "$/oz",
   "description": "实际利率上行背景下黄金续创新高,央行购金与法币信用对冲需求主导。",
-  "status": "ELEVATED",
+  "status": "NORMAL",
   "stale": false,
   "invalidation": "若金价随实际利率回落而下跌,传统机会成本框架恢复;若继续同涨,确认财政/信用对冲叙事。",
   "history": [
@@ -9131,21 +9127,21 @@
    },
    {
     "date": "12-31",
-    "value": 3588.9
+    "value": 3596.7
    },
    {
     "date": "01-01",
-    "value": 3588.9
+    "value": 3596.7
    }
   ]
  },
  {
-  "value": 80.64,
+  "value": 80.87,
   "change1d": 0.0,
-  "change5d": -0.36,
-  "change20d": -3.02,
-  "change60d": -12.2,
-  "percentile": 69,
+  "change5d": -0.07,
+  "change20d": -2.74,
+  "change60d": -11.95,
+  "percentile": 70,
   "id": "oil",
   "name": "原油(WTI)",
   "category": "asset",
@@ -9389,21 +9385,21 @@
    },
    {
     "date": "12-31",
-    "value": 80.64
+    "value": 80.87
    },
    {
     "date": "01-01",
-    "value": 80.64
+    "value": 80.87
    }
   ]
  },
  {
-  "value": 6.03,
+  "value": 5.98,
   "change1d": 0.0,
-  "change5d": 10.47,
-  "change20d": 8.03,
-  "change60d": -9.28,
-  "percentile": 81,
+  "change5d": 9.65,
+  "change20d": 7.23,
+  "change60d": -9.95,
+  "percentile": 79,
   "id": "copper",
   "name": "铜(LME)",
   "category": "asset",
@@ -9647,11 +9643,11 @@
    },
    {
     "date": "12-31",
-    "value": 6.026
+    "value": 5.982
    },
    {
     "date": "01-01",
-    "value": 6.026
+    "value": 5.982
    }
   ]
  },
@@ -9932,11 +9928,11 @@
    },
    {
     "date": "12-31",
-    "value": 27264.361
+    "value": 27264.359
    },
    {
     "date": "01-01",
-    "value": 27264.361
+    "value": 27264.359
    }
   ]
  },
@@ -11828,12 +11824,12 @@
   ]
  },
  {
-  "value": -0.6,
+  "value": -0.37,
   "change1d": 0.0,
-  "change5d": -0.18,
-  "change20d": -0.6,
-  "change60d": -0.72,
-  "percentile": 38,
+  "change5d": -0.11,
+  "change20d": -0.37,
+  "change60d": -0.44,
+  "percentile": 42,
   "id": "fiscalworry",
   "name": "财政信用担忧指数",
   "category": "risk",
