@@ -519,7 +519,7 @@
   "relation": "positive",
   "mechanism": "美元强弱主导人民币双边汇率",
   "strength": 0.7,
-  "status": "INACTIVE"
+  "status": "ACTIVE"
  },
  {
   "id": "e_dxy_eur",
